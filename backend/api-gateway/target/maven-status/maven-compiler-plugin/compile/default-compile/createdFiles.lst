@@ -1,0 +1,3 @@
+com\food\gateway\filter\JwtAuthenticationFilter.class
+com\food\gateway\ApiGatewayApplication.class
+com\food\gateway\filter\JwtAuthenticationFilter$Config.class

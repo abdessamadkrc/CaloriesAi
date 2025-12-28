@@ -1,0 +1,14 @@
+com\food\analysis\service\AiService$2.class
+com\food\analysis\service\AiService.class
+com\food\analysis\repository\FoodAnalysisRepository.class
+com\food\analysis\service\AiService$3.class
+com\food\analysis\dto\AnalysisRequest.class
+com\food\analysis\entity\FoodAnalysis.class
+com\food\analysis\service\AiService$4.class
+com\food\analysis\dto\AnalysisResponse.class
+com\food\analysis\FoodAnalysisServiceApplication.class
+com\food\analysis\controller\FoodAnalysisController.class
+com\food\analysis\service\AiService$5.class
+com\food\analysis\service\AiService$1.class
+com\food\analysis\service\FoodAnalysisService.class
+com\food\analysis\service\KafkaProducerService.class

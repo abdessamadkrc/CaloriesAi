@@ -1,0 +1,55 @@
+<div class="container">
+    <h2>🍽️ Food Calorie Analyzer</h2>
+
+    <div class="form-group">
+        <label>Your Fitness Goal</label>
+        <select [(ngModel)]="fitnessGoal" class="goal-select">
+            <option *ngFor="let goal of fitnessGoals" [value]="goal.value">
+                {{ goal.label }}
+            </option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Upload Food Image</label>
+        <input type="file" (change)="onFileSelected($event)" accept="image/*">
+    </div>
+
+    <button (click)="analyzeFood()" [disabled]="!selectedFile || loading">
+        {{ loading ? 'Analyzing with AI...' : 'Analyze Food' }}
+    </button>
+
+    <div class="result" *ngIf="result">
+        <h3>Analysis Result</h3>
+        <p><strong>Food:</strong> {{ result.foodName }}</p>
+        <p><strong>Estimated Calories:</strong> {{ result.calories }} cal</p>
+
+        <div class="macros">
+            <h4>Macronutrients</h4>
+            <div class="macro-grid">
+                <div class="macro-item protein">
+                    <span class="macro-value">{{ result.protein }}g</span>
+                    <span class="macro-label">Protein</span>
+                </div>
+                <div class="macro-item carbs">
+                    <span class="macro-value">{{ result.carbs }}g</span>
+                    <span class="macro-label">Carbs</span>
+                </div>
+                <div class="macro-item fat">
+                    <span class="macro-value">{{ result.fat }}g</span>
+                    <span class="macro-label">Fat</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="fitness-recommendation">
+            <h4>🎯 Fitness Recommendation</h4>
+            <div class="score-badge" [ngClass]="result.suitabilityScore?.toLowerCase()">
+                {{ result.suitabilityScore }}
+            </div>
+            <p class="recommendation-text">{{ result.fitnessRecommendation }}</p>
+        </div>
+
+        <p class="message">{{ result.message }}</p>
+    </div>
+</div>
