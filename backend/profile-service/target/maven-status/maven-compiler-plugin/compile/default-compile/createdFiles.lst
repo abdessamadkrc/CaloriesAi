@@ -1,0 +1,7 @@
+com\food\profile\dto\ProfileDto.class
+com\food\profile\ProfileServiceApplication.class
+com\food\profile\service\ProfileService.class
+com\food\profile\controller\ProfileController.class
+com\food\profile\service\KafkaConsumerService.class
+com\food\profile\entity\Profile.class
+com\food\profile\repository\ProfileRepository.class

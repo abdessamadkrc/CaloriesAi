@@ -3,4 +3,5 @@ C:\Users\Samad\Desktop\food\backend\profile-service\src\main\java\com\food\profi
 C:\Users\Samad\Desktop\food\backend\profile-service\src\main\java\com\food\profile\controller\ProfileController.java
 C:\Users\Samad\Desktop\food\backend\profile-service\src\main\java\com\food\profile\dto\ProfileDto.java
 C:\Users\Samad\Desktop\food\backend\profile-service\src\main\java\com\food\profile\repository\ProfileRepository.java
+C:\Users\Samad\Desktop\food\backend\profile-service\src\main\java\com\food\profile\service\KafkaConsumerService.java
 C:\Users\Samad\Desktop\food\backend\profile-service\src\main\java\com\food\profile\entity\Profile.java
